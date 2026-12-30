@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 # layer1984
 
 Delusional level: 10 out of 10. A drafted idea. Nothing more.
@@ -55,3 +59,12 @@ The drafted layer, read as a faster Tor that runs inside Kaspa and opens because
 The pieces that do fit are already separate. An onion service carries the bytes. A Kaspa node runs on the user's own machine. A key on that machine is the gate, when a gate is wanted. Native KAS is the money. Payment privacy stays with the Kaspa Privacy Initiative.
 
 This repository is a public draft of that reading. Real funds stay on Testnet-10. The 1984 square remains the square.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
